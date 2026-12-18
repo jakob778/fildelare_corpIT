@@ -1,4 +1,4 @@
-- cloning a vm to use as server/client is less work than creating one from scratch but takes up alot of space
+- cloning a vm to use as server/client is less work than creating one from scratch but takes up alot of space. would be useful to create and keep an unused vm for cloning purposes
 
 - the original vm:s ip gets replaced when cloning, dont know how to solve this issue other than to configure ssh for each vm individually afterwards
 

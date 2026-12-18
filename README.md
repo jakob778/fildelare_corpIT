@@ -24,10 +24,13 @@ v-corpIT-client-2 (vagrant)
 
 there are a lot of steps for setting up the manual server/clients, so i wont list them all in detail (check uppgift1.md for a full description) but among other things, it involves cloning an existing vm, configure its ssh and performance settings, installing necessary nfs tools, changing permissions/ownership and setting a mountpoint for the client vm:s.
 
+setting mountpoint:
 ![setting mountpoint](images/mountpoint.png)
 
+powering up vm:s:
 ![powering up vm:s](images/powerup.png)
 
+nfs in action:
 ![sharing in action](images/inaction.png)
 
 
@@ -35,6 +38,8 @@ there are a lot of steps for setting up the manual server/clients, so i wont lis
 
 for the Vagrant setup, i used Visual Studio Code to get a better overview. i downloaded Vagrantfile, wich is the configuration file for the vm:s, picked a suitable box (a set of configurations) for it to use. then i set the vm performance (memory, and number of cpu:s) collectively. individually, i set the names, network types and ip for each vm so that they form a private network. finally i ran the 'vagrant up' command to create the vm:s. 
 
-![box setup](box.png)
+box setup:
+![box setup](images/box.png)
 
-![vagrantfile](vagrantfile.png)
+vagrantfile:
+![vagrantfile](images/vagrantfile.png)
