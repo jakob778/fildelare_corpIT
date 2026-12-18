@@ -43,14 +43,11 @@ config.vm.define "v2_corpIT_client" do |s|
 
 2. make a .gitignore file to ignore .vagrant and anything else you want it to ignore
 
-3. to create the vm:s, run:
+3. run 
 
 vagrant up
 
-to check if they are up and running:
+to create the vm:s. 
+to see if they are up and running:
 
 vagrant status
-
-and to ssh into them:
-
-vagrant ssh <vm_name>
